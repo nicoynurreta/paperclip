@@ -1,4 +1,4 @@
-# Dockerfile.railway — Railway-compatible variant of the upstream Dockerfile.
+﻿# Dockerfile.railway — Railway-compatible variant of the upstream Dockerfile.
 #
 # WHY THIS FILE EXISTS:
 # Railway does not support the `VOLUME` directive in Dockerfiles — it manages
@@ -53,6 +53,8 @@ COPY packages/plugins/paperclip-plugin-fake-sandbox/package.json packages/plugin
 COPY packages/plugins/plugin-llm-wiki/package.json packages/plugins/plugin-llm-wiki/
 COPY packages/plugins/plugin-workspace-diff/package.json packages/plugins/plugin-workspace-diff/
 COPY patches/ patches/
+# Required for workspace plugin postinstall hooks that reference scripts/link-plugin-dev-sdk.mjs
+COPY scripts/ scripts/
 
 RUN pnpm install --frozen-lockfile
 
