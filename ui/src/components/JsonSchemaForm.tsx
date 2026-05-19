@@ -13,7 +13,6 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
-import { BRAND_NAME } from "@/lib/brand";
 import {
   Select,
   SelectContent,
@@ -498,7 +497,7 @@ const SecretField = React.memo(({
       label={label}
       description={
         description ||
-        `This secret is stored securely via the ${BRAND_NAME} secret provider.`
+        "This secret is stored securely via the Paperclip secret provider."
       }
       required={isRequired}
       error={error}

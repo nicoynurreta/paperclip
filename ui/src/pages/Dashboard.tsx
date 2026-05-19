@@ -26,7 +26,6 @@ import { ChartCard, RunActivityChart, PriorityChart, IssueStatusChart, SuccessRa
 import { PageSkeleton } from "../components/PageSkeleton";
 import type { Agent, Issue } from "@paperclipai/shared";
 import { PluginSlotOutlet } from "@/plugins/slots";
-import { BRAND_NAME } from "@/lib/brand";
 
 const DASHBOARD_ACTIVITY_LIMIT = 10;
 
@@ -177,7 +176,7 @@ export function Dashboard() {
       return (
         <EmptyState
           icon={LayoutDashboard}
-          message={`Welcome to ${BRAND_NAME}. Set up your first company and agent to get started.`}
+          message="Welcome to Paperclip. Set up your first company and agent to get started."
           action="Get Started"
           onAction={openOnboarding}
         />

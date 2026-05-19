@@ -124,7 +124,6 @@ import { InlineEditor } from "@/components/InlineEditor";
 import { PageSkeleton } from "@/components/PageSkeleton";
 import { Identity } from "@/components/Identity";
 import { IssueReferencePill } from "@/components/IssueReferencePill";
-import { BRAND_NAME } from "@/lib/brand";
 
 /* ------------------------------------------------------------------ */
 /*  Section wrapper                                                    */
@@ -196,7 +195,7 @@ export function DesignGuide() {
       <div>
         <h2 className="text-xl font-bold">Design Guide</h2>
         <p className="text-sm text-muted-foreground mt-1">
-          Every component, style, and pattern used across {BRAND_NAME}.
+          Every component, style, and pattern used across Paperclip.
         </p>
       </div>
 
@@ -753,7 +752,7 @@ export function DesignGuide() {
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbLink href="#">{BRAND_NAME} App</BreadcrumbLink>
+              <BreadcrumbLink href="#">Paperclip App</BreadcrumbLink>
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
