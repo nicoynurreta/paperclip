@@ -35,6 +35,7 @@ import {
 import { DEFAULT_CURSOR_LOCAL_MODEL } from "@paperclipai/adapter-cursor-local";
 import { DEFAULT_GEMINI_LOCAL_MODEL } from "@paperclipai/adapter-gemini-local";
 import { DEFAULT_OPENCODE_LOCAL_MODEL, isValidOpenCodeModelId } from "@paperclipai/adapter-opencode-local";
+import { BRAND_NAME } from "@/lib/brand";
 
 function createValuesForAdapterType(
   adapterType: CreateConfigValues["adapterType"],
@@ -271,7 +272,7 @@ export function NewAgent() {
             <div>
               <h2 className="text-sm font-medium">Company skills</h2>
               <p className="mt-1 text-xs text-muted-foreground">
-                Optional skills from the company library. Built-in Paperclip runtime skills are added automatically.
+                Optional skills from the company library. Built-in {BRAND_NAME} runtime skills are added automatically.
               </p>
             </div>
             {availableSkills.length === 0 ? (
